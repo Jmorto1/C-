@@ -1,0 +1,14 @@
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/bin/Debug/net8.0/PokemonPractical
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/bin/Debug/net8.0/PokemonPractical.deps.json
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/bin/Debug/net8.0/PokemonPractical.runtimeconfig.json
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/bin/Debug/net8.0/PokemonPractical.dll
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/bin/Debug/net8.0/PokemonPractical.pdb
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/obj/Debug/net8.0/PokemonPractical.GeneratedMSBuildEditorConfig.editorconfig
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/obj/Debug/net8.0/PokemonPractical.AssemblyInfoInputs.cache
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/obj/Debug/net8.0/PokemonPractical.AssemblyInfo.cs
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/obj/Debug/net8.0/PokemonPractical.csproj.CoreCompileInputs.cache
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/obj/Debug/net8.0/PokemonPractical.dll
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/obj/Debug/net8.0/refint/PokemonPractical.dll
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/obj/Debug/net8.0/PokemonPractical.pdb
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/obj/Debug/net8.0/PokemonPractical.genruntimeconfig.cache
+/media/jmorto/225AA6765AA645FF/desktop/C#/PokemonPractical/obj/Debug/net8.0/ref/PokemonPractical.dll
